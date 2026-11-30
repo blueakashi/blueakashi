@@ -3,6 +3,10 @@ Before diving into computer science, I came from a background of video editing a
 
 Currently, I'm a software engineering student that's passionate about creating visually engaging tools and incorporating efficient storytelling to illustrate an idea. I do so by building code in C++ and Java while testing the applications and design. Outside of class, I like to break down the storytelling in narrative games while also finding new ways to blend in interactive design.
 
+#### Technical Skills
+* **Languages:** Java, C++, FXML
+* **Design:** Figma (UI/UX Wireframing)
+* **Core Concepts:** Data Structures & Algorithms, Object-Oriented Programming (OOP), Software Design
 <!--
 **blueakashi/blueakashi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
