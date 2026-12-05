@@ -1,5 +1,5 @@
 ## Hi, I'm David 👋
-<img src="images/cyberpunkroad.jpg" alt="Road Background" width="700">
+<img src="images/cyberpunkroad.jpg" alt="Road Background" width="600">
 
 Before diving into computer science, I came from a background of video editing and game testing. Video editing taught me a lot about pacing and how an audience experiences a story, while game testing taught me to spot bugs intuitively and find confusing mechanics. 
 
