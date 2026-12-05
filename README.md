@@ -1,7 +1,7 @@
 # Hi, I'm David 👋
 
 <p align="center">
-  <img src="images/cyberpunkroad.jpg" alt="Road Background" width="400">
+  <img src="images/cyberpunkroad.jpg" alt="Road Background" width="500">
 </p>
 
 ---
